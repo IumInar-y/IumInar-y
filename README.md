@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=20,11,6&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%20and%20Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+Distributed+Systems;Turning+Ideas+Into+Production-Grade+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=BF5700&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+Distributed+Systems;Turning+Ideas+Into+Production-Grade+Code" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -137,12 +137,12 @@ Engineered a data-driven stock analysis platform that transforms live financial 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=IumInar-y&show_icons=true&theme=radical&hide_border=true&bg_color=4A4A4A&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9&ring_color=7C3AED" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=IumInar-y&show_icons=true&theme=radical&hide_border=true&bg_color=21262D&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9&ring_color=7C3AED" width="49%"/>
 <img src="https://streak-stats.demolab.com?user=IumInar-y&theme=radical&hide_border=true&background=4A4A4A&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IumInar-y&layout=compact&theme=radical&hide_border=true&bg_color=4A4A4A&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IumInar-y&layout=compact&theme=radical&hide_border=true&bg_color=21262D&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
 
 </div>
 
@@ -152,7 +152,7 @@ Engineered a data-driven stock analysis platform that transforms live financial 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IumInar-y&theme=react-dark&hide_border=true&bg_color=4A4A4A&color=A78BFA&line=8B5CF6&point=ffffff"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IumInar-y&theme=react-dark&hide_border=true&bg_color=21262D&color=A78BFA&line=8B5CF6&point=ffffff"/>
 
 </div>
 
