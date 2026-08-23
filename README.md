@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%26Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%20%26%20Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+Distributed+Systems;Turning+Ideas+Into+Production-Grade+Code" alt="Typing SVG" />
@@ -10,7 +10,8 @@
 
 <img src="https://img.shields.io/badge/Studying-Computer_Science_%26_Film_%26_Television-orange"/>
 <img src="https://img.shields.io/badge/School-College_of_the_Canyons-orange"/>
-<img src="Static Badge" src="https://img.shields.io/badge/Location-Los_Angeles-orange">
+<img src="https://img.shields.io/badge/Location-Los_Angeles-orange"/>
+
 
 
 <br/><br/>
