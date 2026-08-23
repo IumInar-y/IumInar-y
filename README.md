@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
+<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-BF5700?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
 <a href="https://linkedin.com/in/noah-fangonil"><img src="https://img.shields.io/badge/LinkedIn-BF5700?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
 <a href="mailto:noah24f@gmail.com"><img src="https://img.shields.io/badge/Email-BF5700?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
 <a href="https://github.com/IumInar-y"><img src="https://img.shields.io/badge/GitHub-BF5700?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
@@ -137,12 +137,12 @@ Engineered a data-driven stock analysis platform that transforms live financial 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=IumInar-y&show_icons=true&theme=radical&hide_border=true&bg_color=BF5700&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9&ring_color=7C3AED" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=IumInar-y&theme=radical&hide_border=true&background=BF5700&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=IumInar-y&show_icons=true&theme=radical&hide_border=true&bg_color=4A4A4A&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9&ring_color=7C3AED" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=IumInar-y&theme=radical&hide_border=true&background=4A4A4A&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IumInar-y&layout=compact&theme=radical&hide_border=true&bg_color=BF5700&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IumInar-y&layout=compact&theme=radical&hide_border=true&bg_color=4A4A4A&title_color=A78BFA&text_color=c9d1d9" width="49%"/>
 
 </div>
 
@@ -152,7 +152,7 @@ Engineered a data-driven stock analysis platform that transforms live financial 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IumInar-y&theme=react-dark&hide_border=true&bg_color=BF5700&color=A78BFA&line=8B5CF6&point=ffffff"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IumInar-y&theme=react-dark&hide_border=true&bg_color=4A4A4A&color=A78BFA&line=8B5CF6&point=ffffff"/>
 
 </div>
 
