@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=YOUR%20NAME&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%26Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+Distributed+Systems;Turning+Ideas+Into+Production-Grade+Code" alt="Typing SVG" />
@@ -8,9 +8,10 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/CGPA-9.0%2F10-7C3AED?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/Location-India-8B5CF6?style=flat-square&labelColor=1a1a2e&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Studying-Computer_Science_%26_Film_%26_Television-orange"/>
+<img src="https://img.shields.io/badge/School-College_of_the_Canyons-orange"/>
+<img src="Static Badge" src="https://img.shields.io/badge/Location-Los_Angeles-orange">
+
 
 <br/><br/>
 
@@ -54,19 +55,19 @@ I am currently seeking internship opportunities in Software Engineering, Systems
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,typescript,go&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript&theme=dark"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,postgres,mongodb,redis,graphql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark"/>
 
 **Cloud, DevOps & Tooling**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions,git,linux,nginx&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=githubactions,git,linux&theme=dark"/>
 
 ---
 
@@ -126,19 +127,6 @@ A real-time financial analytics application that aggregates market data, evaluat
 Engineered a data-driven stock analysis platform that transforms live financial data into actionable trading signals. Designed modular indicator pipelines for moving averages, RSI calculations, and volatility detection while implementing a resilient API strategy to overcome cross-origin restrictions for historical market data. Built a responsive dashboard capable of tracking multiple securities simultaneously and notifying users when predefined investment conditions are met.
 
 </details>
-
-</div>
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/yourusername"><img src="https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://geeksforgeeks.org/user/yourusername"><img src="https://img.shields.io/badge/GeeksforGeeks-7C3AED?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://hackerrank.com/yourusername"><img src="https://img.shields.io/badge/HackerRank-8B5CF6?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://codechef.com/users/yourusername"><img src="https://img.shields.io/badge/CodeChef-A78BFA?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1a2e"/></a>
 
 </div>
 
