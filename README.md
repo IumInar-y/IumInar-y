@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%20and%20Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=20,11,6&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Film%20and%20Television%20Creative%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+AI%2FML+Products;Full+Stack+%7C+Cloud+%7C+Distributed+Systems;Turning+Ideas+Into+Production-Grade+Code" alt="Typing SVG" />
@@ -16,16 +16,16 @@
 
 <br/><br/>
 
-<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/noah-fangonil"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="mailto:noah24f@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/IumInar-y"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
+<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=BF5700"/></a>
+<a href="https://linkedin.com/in/noah-fangonil"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=BF5700"/></a>
+<a href="mailto:noah24f@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=BF5700"/></a>
+<a href="https://github.com/IumInar-y"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=BF5700"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=IumInar-y&style=flat-square&color=6d28d9&label=Profile+Views"/>
-<img src="https://img.shields.io/github/followers/IumInar-y?style=flat-square&color=7c3aed&labelColor=1a1a2e&label=Followers"/>
-<img src="https://img.shields.io/github/stars/IumInar-y?style=flat-square&color=8b5cf6&labelColor=1a1a2e&label=Stars"/>
+<img src="https://komarev.com/ghpvc/?username=IumInar-y&style=flat-square&color=BF5700&label=Profile+Views"/>
+<img src="https://img.shields.io/github/followers/IumInar-y?style=flat-square&color=BF5700&labelColor=1a1a2e&label=Followers"/>
+<img src="https://img.shields.io/github/stars/IumInar-y?style=flat-square&color=BF5700&labelColor=1a1a2e&label=Stars"/>
 
 </div>
 
@@ -158,15 +158,6 @@ Engineered a data-driven stock analysis platform that transforms live financial 
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/IumInar-y/IumInar-y/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
 
 ## 🎯 Current Focus
 
@@ -193,10 +184,10 @@ current_focus:
 
 <div align="center">
 
-<a href="mailto:noah24f@gmail.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/noah-fangonil/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/IumInar-y"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
+<a href="mailto:noah24f@gmail.com"><img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=BF5700"/></a>
+<a href="https://linkedin.com/in/noah-fangonil/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=BF5700"/></a>
+<a href="https://github.com/IumInar-y"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=BF5700"/></a>
+<a href="https://google.com"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=BF5700"/></a>
 
 </div>
 
