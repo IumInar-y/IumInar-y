@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4A0E17,100:800020&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Engineer%20%7C%20CS%20%26%20Film%20Student%20%7C%20Builder&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4A0E17,100:800020&text=Noah%20Fangonil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Aspiring%20Technical%20Artist%20%7C%20CS%20%2B%20Digital%20Media%20Student%20%7C%20Builder&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=B03A52&center=true&vCenter=true&width=650&lines=Building+Secure%2C+User-Centric+Tools;Python+%7C+JavaScript+%7C+Bash;Where+Code+Meets+Creative+Direction;Tested%2C+Local-First%2C+No+Surprises" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=B03A52&center=true&vCenter=true&width=650&lines=Building+Secure%2C+User-Centric+Tools;Python+%7C+JavaScript+%7C+Bash;Where+Code+Meets+Art;Tested%2C+Local-First%2C+No+Surprises" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Studying-Computer_Science_%26_Film_%26_Television-800020"/>
+<img src="https://img.shields.io/badge/Studying-Computer_Science_%26_Digital_Media-800020"/>
 <img src="https://img.shields.io/badge/School-College_of_the_Canyons-800020"/>
-<img src="https://img.shields.io/badge/Location-Los_Angeles-800020"/>
+<img src="https://img.shields.io/badge/Transferring-Fall_2027-800020"/>
+<img src="https://img.shields.io/badge/Location-Santa_Clarita%2C_CA-800020"/>
 <img src="https://img.shields.io/badge/Eagle_Scout-800020"/>
 
 <br/><br/>
@@ -36,23 +37,17 @@
 
 ## 🧠 About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IumInar-y/IumInar-y/output/github-snake-dark.svg"/>
-  <img align="right" width="35%" alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/IumInar-y/IumInar-y/output/github-snake.svg"/>
-</picture>
+Aspiring **Technical Artist and Computer Science student** at College of the Canyons, transferring in Fall 2027 to study computational art: where code and art meet. I like building tools that are secure, well-tested, and easy to use, from web security scanners and market dashboards to macOS utilities and camera apps that run entirely on your own machine. Long term, I want to work in VFX and game production, in roles where the code is the artwork.
 
-Aspiring **Software Engineer and Computer Science student** studying CS alongside Film & Television. I like building tools that are secure, well-tested, and easy to use, from web security scanners and market dashboards to macOS utilities and camera apps that run entirely on your own machine.
+I work mainly in Python, JavaScript, and Bash, and I'm currently learning Blender and Three.js. I write tests for my work (pytest, Jest, and custom shell and in-browser suites), write a design spec before I write code, and lean on AI-assisted development to move fast without cutting corners. My video editing and VFX work (After Effects, Premiere, motion tracking, rotoscoping) shapes how I think about interfaces: what the user sees, in what order, and why.
 
-I work mainly in Python, JavaScript, and Bash. I write tests for my work (pytest, Jest, and custom shell and in-browser suites), write a design spec before I write code, and lean on AI-assisted development to move fast without cutting corners. My film background shapes how I think about interfaces: what the user sees, in what order, and why.
-
-Outside of code, I'm an Eagle Scout and a former design lead, and I bring that same collaborative, disciplined, problem-solving mindset to every team I join.
+Outside of code, I'm an Eagle Scout and a former Order of the Arrow Vice Chief of Programs, and I bring that same collaborative, disciplined, problem-solving mindset to every team I join.
 
 **🎯 Open To:**
 
-- Software Engineering & Media Marketing Internships
+- Technical Art, FX TD & Creative Technologist Internships (VFX & Games)
+- Computational Art & Creative Coding Collaborations
 - AI/ML Research Collaborations
-
-<br clear="right"/>
 
 ---
 
@@ -60,7 +55,7 @@ Outside of code, I'm an Eagle Scout and a former design lead, and I bring that s
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,javascript,java,bash&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,javascript,java,cpp,bash&theme=dark"/>
 
 **Frontend**
 
@@ -69,6 +64,10 @@ Outside of code, I'm an Eagle Scout and a former design lead, and I bring that s
 **Backend & APIs**
 
 <img src="https://skillicons.dev/icons?i=flask,notion&theme=dark"/>
+
+**3D, Creative Coding & VFX**
+
+<img src="https://skillicons.dev/icons?i=blender,threejs,ae,pr,ps&theme=dark"/>
 
 **Tooling & Platforms**
 
@@ -87,6 +86,8 @@ Outside of code, I'm an Eagle Scout and a former design lead, and I bring that s
 | **Cybersecurity** | ⭐⭐⭐ | Security headers, TLS/HTTPS, CORS and cookie analysis, allowlist/denylist safety design |
 | **Shell Scripting & macOS** | ⭐⭐⭐ | Portable Bash 3.2, BSD userland, sandboxed test suites, safe file operations |
 | **Browser Media APIs** | ⭐⭐⭐ | getUserMedia camera capture, Canvas 2D image processing, WebAudio |
+| **Video & VFX** | ⭐⭐⭐ | After Effects, Premiere Pro, Photoshop, motion tracking, rotoscoping |
+| **3D & Creative Coding** | ⭐⭐ | Blender modeling and scene building, Three.js interactive pieces, p5.js generative art |
 | **Testing & Software Design** | ⭐⭐⭐⭐ | Spec-first design, unit testing, pure-core / thin-shell architecture, OOP |
 | **AI-Assisted Development** | ⭐⭐⭐⭐ | Building Claude Code skills and agent workflows, prompt and spec writing |
 
@@ -207,7 +208,10 @@ A Python script that syncs assignments and exams from my Canvas calendar feed in
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/800020/IumInar-y" alt="Contribution chart" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IumInar-y/IumInar-y/output/github-snake-dark.svg"/>
+  <img alt="Snake eating my GitHub contribution graph" width="100%" src="https://raw.githubusercontent.com/IumInar-y/IumInar-y/output/github-snake.svg"/>
+</picture>
 
 </div>
 
@@ -218,18 +222,17 @@ A Python script that syncs assignments and exams from my Canvas calendar feed in
 ```yaml
 current_focus:
   learning:
+    - Blender modeling, materials, lighting & rendering
+    - Three.js & p5.js creative coding
     - Advanced Data Structures
-    - System Design
     - Large Language Models & Agent Workflows
     - Gaussian Splatting, CUDA & neural graphics in video editing tools
 
   building:
+    - The Arrival (Blender 3D scene for my computational art portfolio)
+    - The Things We Forget (interactive Three.js artwork)
     - AI-powered developer productivity tools (Claude Code skills)
     - Tools that make creative directing and shooting easier
-
-  open_to:
-    - Software Engineering & Media Marketing Internships
-    - AI/ML Research Collaborations
 ```
 
 ---
